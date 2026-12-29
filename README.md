@@ -50,3 +50,6 @@ game/server are stopped. No SDK or proprietary game binaries are distributed.
 HeLveTiCxHeRoS, with AI assistance. Original generated portrait. Native
 game assets are referenced by their existing IDs, not redistributed.
 See NOTICE.md for attribution and terms.
+
+## Download
+[Download the installable release ZIP](release/Quartermaster-0.3.2-SPT5.zip) (release candidate). Verify the optional [SHA-256 checksum](release/SHA256SUMS.txt).
