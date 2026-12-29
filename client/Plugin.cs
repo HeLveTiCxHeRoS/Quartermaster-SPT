@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace Quartermaster.Client;
 
-[BepInPlugin("local.quartermaster.client","Quartermaster","0.3.2")]
+[BepInPlugin("com.helveticxheros.quartermaster","HeLveTiCxHeRoS-Quartermaster","0.3.3")]
 [BepInProcess("EscapeFromTarkov.exe")]
 [BepInDependency("com.sptushonka.singleplayer",BepInDependency.DependencyFlags.HardDependency)]
 [BepInDependency("com.bepis.bepinex.configurationmanager",BepInDependency.DependencyFlags.SoftDependency)]
@@ -28,8 +28,8 @@ public sealed class Plugin:BasePlugin
     public override void Load()
     {
         if(!IL2CPPChainloader.Instance.Plugins.TryGetValue("com.sptushonka.singleplayer",out var sp)||
-            sp.Metadata.Version.Major!=5||sp.Metadata.Version.Minor!=0)
-        {Log.LogWarning("Quartermaster test access requires SPT 5.0.x.");return;}
+            sp.Metadata.Version.ToString()!="5.0.1")
+        {Log.LogWarning("Quartermaster test access requires SPT 5.0.1.");return;}
         access=Config.Bind("Quartermaster","Test access",false,
             "Only for the active local SPT profile. On: unlock Quartermaster without completing the quest. Off: lock again unless the quest was legitimately completed. Change in main menu, not during a raid. Inventory, money, quest progress and other traders stay unchanged.");
         SetDisplay(false);
@@ -78,14 +78,15 @@ public sealed class Plugin:BasePlugin
                 {
                     var result=JsonSerializer.Deserialize<Result>(task.GetAwaiter().GetResult());
                     if(result==null||!result.Ok||result.ProfileId!=id)throw new InvalidOperationException(result?.Error??"Unexpected server reply.");
+                    var statusChanged=!loaded||confirmed!=result.TestEnabled||completed!=result.QuestCompleted;
                     confirmed=result.TestEnabled;completed=result.QuestCompleted;loaded=true;SetDisplay(confirmed);
                     if(profile!.TryGetTraderInfo(TraderId,out var trader)&&trader!=null&&trader.Unlocked!=result.Unlocked)
                     {
                         trader.Unlocked=result.Unlocked;
                         trader.OnAvailabilityChangedField?.Invoke();
                     }
-                    Log.LogInfo(completed?"Quartermaster: quest unlock preserved.":confirmed?"Quartermaster test access enabled.":"Quartermaster test access disabled.");
-                    nextCheck=Time.unscaledTime+20;
+                    if(statusChanged)Log.LogInfo(completed?"Quartermaster: quest unlock preserved.":confirmed?"Quartermaster test access enabled.":"Quartermaster test access disabled.");
+                    nextCheck=Time.unscaledTime+60;
                 }
                 catch(Exception e){loaded=false;SetDisplay(confirmed);Log.LogWarning("Quartermaster request failed: "+e.Message);nextCheck=Time.unscaledTime+10;}
                 return;
@@ -103,6 +104,7 @@ public sealed class Plugin:BasePlugin
         [property:JsonPropertyName("questCompleted")]bool QuestCompleted,[property:JsonPropertyName("error")]string? Error);
 }
 public sealed class Runner:MonoBehaviour { internal static Plugin? Owner; public Runner(IntPtr ptr):base(ptr){} private void Update()=>Owner?.Tick(); }
+
 
 
 

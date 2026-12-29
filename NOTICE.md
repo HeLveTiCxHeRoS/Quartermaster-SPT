@@ -1,9 +1,10 @@
 # Legal and attribution
 
-Original community mod source by HeLveTiCxHeRoS, developed with AI assistance.
-All rights reserved. No third-party game binaries, SDK assemblies, game files,
-profiles, or credentials are distributed. This unofficial project is for local
-single-player SPT only and is not affiliated with Battlestate Games or the SPT team.
-All third-party names and game assets remain the property of their respective owners.
-An open-source license has not been selected; public visibility does not grant
-permission to redistribute modified versions.
+Quartermaster is an original mod by HeLveTiCxHeRoS, developed with AI assistance.
+Its original source and accompanying original files are distributed under the MIT
+License (see LICENSE). No game binaries, SDK assemblies, profiles or credentials
+are distributed. Existing game assets are referenced by template IDs only.
+The trader portrait is original AI-generated artwork.
+All third-party names and game assets remain the property of their respective
+owners. This unofficial mod is not affiliated with Battlestate Games or SPT.
+Local single-player SPT only.

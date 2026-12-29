@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.3
+- Matching client/server Forge GUID, plugin display name, exact tested compatibility and quieter status logging. Quest data unchanged.
+
 ## 0.3.2
 - English test-access setting and English introductory message.
 - English quest text and item names retained; German locale remains available.
@@ -19,3 +22,4 @@
 
 ## 0.1.x
 - Trader, one-ruble eligible catalogue, introductory quest, and spawn/locale fixes.
+

@@ -1,6 +1,6 @@
 # Quartermaster
 
-**Version 0.3.2 — English release candidate for local SPT 5.0.x.**
+**Version 0.3.3 — English release candidate for local SPT 5.0.1.**
 
 Quartermaster is a custom fictional trader for a local single-player game.
 He sells eligible in-game catalogue items, including compatible mod-added
@@ -23,7 +23,7 @@ by the test switch. Enable/disable from the main menu, not during a raid.
 2. Extract both the SPT_Runtime and BepInEx folders from the release ZIP into
    your SPT game root. Replace any earlier Quartermaster version, do not duplicate it.
 3. Restart the server and game. Complete the Prapor quest or open F12,
-   expand Quartermaster, and enable **Test access**.
+   expand HeLveTiCxHeRoS-Quartermaster, and enable **Test access**.
 4. Reopen the trading screen if needed; disable Test access to lock again.
 
 For a full quest replay, use a fresh separate profile.
@@ -33,7 +33,7 @@ your profile before updating or removing the mod. No automatic profile resets.
 ## Compatibility and testing
 Built against SPTushonka 5.0.1 / IL2CPP. Server startup, generated loot, and
 reversible unlock logic were tested on 5.0.1. Prior 0.3.1 client logs confirm
-successful test-access requests. The English 0.3.2 build still needs a complete
+successful test-access requests. The English 0.3.3 build still needs a complete
 in-game quest and client UI regression. Other 5.0.x patch versions are not verified.
 Local single-player only; not for live EFT or multiplayer.
 
@@ -49,7 +49,21 @@ game/server are stopped. No SDK or proprietary game binaries are distributed.
 ## Credits
 HeLveTiCxHeRoS, with AI assistance. Original generated portrait. Native
 game assets are referenced by their existing IDs, not redistributed.
-See NOTICE.md for attribution and terms.
+MIT licensed. See LICENSE and NOTICE.md for attribution and terms.
 
 ## Download
-[Download the installable release ZIP](release/Quartermaster-0.3.2-SPT5.zip) (release candidate). Verify the optional [SHA-256 checksum](release/SHA256SUMS.txt).
+[Download the installable release ZIP](release/Quartermaster-0.3.3-SPT5.zip) (release candidate). Verify the optional [SHA-256 checksum](release/SHA256SUMS.txt).
+
+
+## Forge submission notes
+- Shared client/server GUID: com.helveticxheros.quartermaster.
+- SPT compatibility: **5.0.1 only**.
+- The optional F12 client sends the active in-game PMC identifier and optional
+  test-access boolean to the configured SPT server's /quartermaster/test-access
+  route for status and explicit toggles. No external services, telemetry or
+  personal information are collected. The client is optional; removing its
+  DLL disables this interface (turn test access off before removing it).
+- The trader, quest and item IDs are unchanged; existing legitimate quest
+  completion and progress are preserved.
+- VirusTotal of the exact ZIP and fresh-install in-game tests are required.
+

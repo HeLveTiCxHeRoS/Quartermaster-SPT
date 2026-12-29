@@ -27,17 +27,17 @@ namespace Quartermaster;
 
 public sealed record ModMetadata : IModMetadata
 {
-    public string ModGuid { get; init; } = "local.quartermaster.spt5";
+    public string ModGuid { get; init; } = "com.helveticxheros.quartermaster";
     public string Name { get; init; } = "Quartermaster";
     public string Author { get; init; } = "HeLveTiCxHeRoS";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("0.3.2");
-    public SemanticVersioning.Range SptVersion { get; init; } = new(">=5.0.0 <5.1.0");
+    public SemanticVersioning.Version Version { get; init; } = new("0.3.3");
+    public SemanticVersioning.Range SptVersion { get; init; } = new("5.0.1");
     public bool HasPrepatcher { get; init; }
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
-    public string? Url { get; init; }
-    public string License { get; init; } = "All rights reserved";
+    public string? Url { get; init; } = "https://github.com/HeLveTiCxHeRoS/Quartermaster-SPT";
+    public string License { get; init; } = "MIT";
 }
 
 internal static class Ids
@@ -452,5 +452,7 @@ public sealed class TestAccessRouter(JsonUtil json,TestAccessService service):St
         async (url,request,sessionId,output,token)=>await service.Handle(request,sessionId,token))])
 {
 }
+
+
 
 
