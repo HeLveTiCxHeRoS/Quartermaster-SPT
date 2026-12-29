@@ -1,0 +1,13 @@
+bin/
+obj/
+*.dll
+*.pdb
+*.zip
+*.bak
+*.log
+*.cfg
+.env*
+LocalReferences/
+SPT_Runtime/
+BepInEx/
+profiles/

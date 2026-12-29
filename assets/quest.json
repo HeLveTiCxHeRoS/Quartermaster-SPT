@@ -1,0 +1,444 @@
+{
+  "_id": "78a100000000000000000002",
+  "canShowNotificationsInGame": true,
+  "conditions": {
+    "AvailableForFinish": [
+      {
+        "id": "78a100000000000000000010",
+        "index": 0,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "FindItem",
+        "target": [
+          "78a100000000000000000003"
+        ],
+        "value": 1,
+        "onlyFoundInRaid": false,
+        "dogtagLevel": 0,
+        "maxDurability": 100,
+        "minDurability": 0,
+        "countInRaid": false,
+        "isEncoded": false,
+        "includeEquipment": true
+      },
+      {
+        "id": "78a100000000000000000011",
+        "index": 1,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 1,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "CounterCreator",
+        "value": 1,
+        "type": "Completion",
+        "oneSessionOnly": false,
+        "isResetOnConditionFailed": false,
+        "isNecessary": false,
+        "doNotResetIfCounterCompleted": false,
+        "counter": {
+          "id": "78a100000000000000000012",
+          "conditions": [
+            {
+              "id": "78a100000000000000000013",
+              "dynamicLocale": false,
+              "status": [
+                "Survived",
+                "Runner"
+              ],
+              "conditionType": "ExitStatus"
+            },
+            {
+              "id": "78a100000000000000000014",
+              "dynamicLocale": false,
+              "target": [
+                "bigmap"
+              ],
+              "conditionType": "Location"
+            }
+          ]
+        },
+        "completeInSeconds": 0,
+        "isNotGroupProgress": false
+      },
+      {
+        "id": "78a100000000000000000015",
+        "index": 2,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 2,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "HandoverItem",
+        "target": [
+          "78a100000000000000000003"
+        ],
+        "value": 1,
+        "onlyFoundInRaid": false,
+        "dogtagLevel": 0,
+        "maxDurability": 100,
+        "minDurability": 0,
+        "isEncoded": false,
+        "includeEquipment": true
+      },
+      {
+        "id": "78a100000000000000000040",
+        "index": 3,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 3,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "FindItem",
+        "target": [
+          "78a100000000000000000004"
+        ],
+        "value": 1,
+        "onlyFoundInRaid": false,
+        "dogtagLevel": 0,
+        "maxDurability": 100,
+        "minDurability": 0,
+        "countInRaid": false,
+        "isEncoded": false,
+        "includeEquipment": true
+      },
+      {
+        "id": "78a100000000000000000041",
+        "index": 4,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 4,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "HandoverItem",
+        "target": [
+          "78a100000000000000000004"
+        ],
+        "value": 1,
+        "onlyFoundInRaid": false,
+        "dogtagLevel": 0,
+        "maxDurability": 100,
+        "minDurability": 0,
+        "isEncoded": false,
+        "includeEquipment": true
+      },
+      {
+        "id": "78a100000000000000000042",
+        "index": 5,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 5,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "FindItem",
+        "target": [
+          "78a100000000000000000005"
+        ],
+        "value": 1,
+        "onlyFoundInRaid": false,
+        "dogtagLevel": 0,
+        "maxDurability": 100,
+        "minDurability": 0,
+        "countInRaid": false,
+        "isEncoded": false,
+        "includeEquipment": true
+      },
+      {
+        "id": "78a100000000000000000043",
+        "index": 6,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 6,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "HandoverItem",
+        "target": [
+          "78a100000000000000000005"
+        ],
+        "value": 1,
+        "onlyFoundInRaid": false,
+        "dogtagLevel": 0,
+        "maxDurability": 100,
+        "minDurability": 0,
+        "isEncoded": false,
+        "includeEquipment": true
+      },
+      {
+        "id": "78a100000000000000000044",
+        "index": 7,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 7,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "HandoverItem",
+        "target": [
+          "5449016a4bdc2d6f028b456f"
+        ],
+        "value": 1000000,
+        "onlyFoundInRaid": false,
+        "dogtagLevel": 0,
+        "maxDurability": 100,
+        "minDurability": 0,
+        "isEncoded": false,
+        "includeEquipment": true
+      },
+      {
+        "id": "78a100000000000000000045",
+        "index": 8,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 8,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "HandoverItem",
+        "target": [
+          "5696686a4bdc2da3298b456a"
+        ],
+        "value": 10000,
+        "onlyFoundInRaid": false,
+        "dogtagLevel": 0,
+        "maxDurability": 100,
+        "minDurability": 0,
+        "isEncoded": false,
+        "includeEquipment": true
+      }
+    ],
+    "AvailableForStart": [
+      {
+        "id": "78a10000000000000000000f",
+        "index": 0,
+        "dynamicLocale": false,
+        "visibilityConditions": [],
+        "globalQuestCounterId": "",
+        "parentId": "",
+        "props": {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": ""
+        },
+        "conditionType": "Level",
+        "compareMethod": ">=",
+        "value": 1
+      }
+    ],
+    "Fail": [],
+    "AutoStart": []
+  },
+  "description": "78a100000000000000000002 description",
+  "failMessageText": "78a100000000000000000002 failMessageText",
+  "name": "78a100000000000000000002 name",
+  "note": "78a100000000000000000002 note",
+  "traderId": "54cb50c76803fa8b248b4571",
+  "location": "any",
+  "image": "/files/quest/icon/default.jpg",
+  "type": "PickUp",
+  "isStoryQuest": false,
+  "isKey": false,
+  "restartable": false,
+  "instantComplete": false,
+  "secretQuest": false,
+  "startedMessageText": "78a100000000000000000002 startedMessageText",
+  "successMessageText": "78a100000000000000000002 successMessageText",
+  "acceptPlayerMessage": "78a100000000000000000002 acceptPlayerMessage",
+  "acceptanceAndFinishingSource": "eft",
+  "declinePlayerMessage": "78a100000000000000000002 declinePlayerMessage",
+  "completePlayerMessage": "78a100000000000000000002 completePlayerMessage",
+  "rewards": {
+    "Started": [],
+    "Success": [
+      {
+        "id": "78a10000000000000000001e",
+        "index": 0,
+        "type": "Experience",
+        "unknown": false,
+        "gameMode": [
+          "regular",
+          "pve",
+          "pvp-season"
+        ],
+        "availableInGameEditions": [],
+        "illustrationConfig": {
+          "image": "",
+          "bigImage": "",
+          "isBigImage": false
+        },
+        "isHidden": false,
+        "isImportant": false,
+        "value": 3500
+      },
+      {
+        "id": "78a10000000000000000001f",
+        "index": 1,
+        "type": "Item",
+        "unknown": false,
+        "gameMode": [
+          "regular",
+          "pve",
+          "pvp-season"
+        ],
+        "availableInGameEditions": [],
+        "illustrationConfig": {
+          "image": "",
+          "bigImage": "",
+          "isBigImage": false
+        },
+        "isHidden": false,
+        "isImportant": false,
+        "value": 25000,
+        "target": "78a100000000000000000020",
+        "items": [
+          {
+            "_id": "78a100000000000000000020",
+            "_tpl": "5449016a4bdc2d6f028b456f",
+            "upd": {
+              "StackObjectsCount": 25000
+            }
+          }
+        ],
+        "isEncoded": false,
+        "findInRaid": false,
+        "isDeliverByMail": true
+      },
+      {
+        "id": "78a100000000000000000021",
+        "index": 2,
+        "type": "TraderStanding",
+        "unknown": false,
+        "gameMode": [
+          "regular",
+          "pve",
+          "pvp-season"
+        ],
+        "availableInGameEditions": [],
+        "illustrationConfig": {
+          "image": "",
+          "bigImage": "",
+          "isBigImage": false
+        },
+        "isHidden": false,
+        "isImportant": false,
+        "target": "54cb50c76803fa8b248b4571",
+        "value": 0.02
+      },
+      {
+        "id": "78a100000000000000000022",
+        "index": 3,
+        "type": "TraderUnlock",
+        "unknown": false,
+        "gameMode": [
+          "regular",
+          "pve",
+          "pvp-season"
+        ],
+        "availableInGameEditions": [],
+        "illustrationConfig": {
+          "image": "",
+          "bigImage": "",
+          "isBigImage": false
+        },
+        "isHidden": false,
+        "isImportant": false,
+        "target": "78a100000000000000000001"
+      },
+      {
+        "id": "78a100000000000000000023",
+        "index": 4,
+        "type": "TraderStanding",
+        "unknown": false,
+        "gameMode": [
+          "regular",
+          "pve",
+          "pvp-season"
+        ],
+        "availableInGameEditions": [],
+        "illustrationConfig": {
+          "image": "",
+          "bigImage": "",
+          "isBigImage": false
+        },
+        "isHidden": false,
+        "isImportant": false,
+        "target": "78a100000000000000000001",
+        "value": 0.05
+      }
+    ],
+    "Fail": []
+  },
+  "status": 0,
+  "changeQuestMessageText": "78a100000000000000000002 changeQuestMessageText",
+  "side": "Pmc",
+  "progressSource": "eft",
+  "rankingModes": [],
+  "gameModes": [],
+  "arenaLocations": [],
+  "icon": "",
+  "inBufferZoneOnly": false,
+  "notDisplayedQuest": false,
+  "notes": {
+    "Started": null,
+    "Success": null,
+    "Fail": null
+  },
+  "rewardsInfo": [],
+  "tierAccessory": 0
+}
