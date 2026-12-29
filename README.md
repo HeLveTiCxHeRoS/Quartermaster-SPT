@@ -52,7 +52,7 @@ game assets are referenced by their existing IDs, not redistributed.
 MIT licensed. See LICENSE and NOTICE.md for attribution and terms.
 
 ## Download
-[Download the installable release ZIP](release/Quartermaster-0.3.3-SPT5.zip) (release candidate). Verify the optional [SHA-256 checksum](release/SHA256SUMS.txt).
+[Download the installable release ZIP](release/Quartermaster-0.3.3-Forge.zip) (release candidate). Verify the optional [SHA-256 checksum](release/SHA256SUMS.txt).
 
 
 ## Forge submission notes
@@ -66,4 +66,5 @@ MIT licensed. See LICENSE and NOTICE.md for attribution and terms.
 - The trader, quest and item IDs are unchanged; existing legitimate quest
   completion and progress are preserved.
 - VirusTotal of the exact ZIP and fresh-install in-game tests are required.
+
 
