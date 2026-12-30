@@ -11,3 +11,7 @@ LocalReferences/
 SPT_Runtime/
 BepInEx/
 profiles/
+
+# Local review and test artifacts.
+audit/
+*.preview

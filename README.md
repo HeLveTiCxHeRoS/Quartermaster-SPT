@@ -7,7 +7,7 @@ He sells eligible in-game catalogue items, including compatible mod-added
 items, at **one in-game ruble each**. Global prices are not changed.
 
 ## A New Contact
-Prapor's introductory quest unlocks Quartermaster:
+Prapor's introductory quest unlocks Quartermaster from level 1:
 - Find the lost shipping documents on Customs and extract.
 - Find the sealed inventory list and depot access card on Factory (day/night).
 - Hand over all three quest items, 1,000,000 in-game rubles and 10,000 in-game USD.
@@ -33,18 +33,40 @@ your profile before updating or removing the mod. No automatic profile resets.
 ## Compatibility and testing
 Built against SPTushonka 5.0.1 / IL2CPP. Server startup, generated loot, and
 reversible unlock logic were tested on 5.0.1. Prior 0.3.1 client logs confirm
-successful test-access requests. The English 0.3.3 build still needs a complete
-in-game quest and client UI regression. Other 5.0.x patch versions are not verified.
+successful test-access requests. A complete in-game quest and client UI regression
+remains to be performed. Other 5.0.x patch versions are not verified.
 Local single-player only; not for live EFT or multiplayer.
 
-## Build
-Use the .NET 10 SDK and your own SPT installation.
-    dotnet build server/Quartermaster.csproj -c Release -p:SptRoot="C:/SPT"
-    dotnet build client/Quartermaster.Client.csproj -c Release -p:SptRoot="C:/SPT"
+## Build from complete source
 
-Copy the server DLL and assets into SPT_Runtime/user/mods/Quartermaster,
-and the client DLL into BepInEx/plugins/Quartermaster, only while the
-game/server are stopped. No SDK or proprietary game binaries are distributed.
+1. Install the official Microsoft .NET SDK **10.0.405** and own a working local
+   SPT 5.0.1 installation, including its generated IL2CPP interop assemblies.
+2. From the repository root, run the following in PowerShell:
+
+   ```powershell
+   .\build.ps1 -SptRoot 'C:\SPT'
+   ```
+
+   If the SDK is not on PATH, pass `-DotNet 'C:\path\to\dotnet.exe'`.
+3. The script compiles both ordinary C# projects in Release configuration
+   against local SPT references, then writes the 8-entry install ZIP and its
+   SHA-256 checksum to `release/`. No obfuscation, source minification,
+   IL rewriting, embedding of proprietary assets, third-party download, or
+   executable post-processing is used. Path mapping, deterministic compiler
+   settings and fixed ZIP entry ordering/timestamps support repeatable builds.
+   Use identical SPT reference files and SDK/runtime versions when checking
+   the published checksums.
+
+The server project is `server/Quartermaster.csproj`. The optional F12 client
+project is `client/Quartermaster.Client.csproj`. All mod behavior is visible
+in the corresponding C# files; the `assets/` JSON files are plain text data.
+The SHA-256 use in the game code creates stable in-game catalogue IDs only,
+not encrypted or obscured code. Harmony's indexed argument names have their
+normal patching meaning and are explained in the source.
+
+The source tree contains no SPT or proprietary game assemblies.
+See [SECURITY-REVIEW.md](SECURITY-REVIEW.md) for the exact release checks and
+[BUILD-REFERENCES.sha256](BUILD-REFERENCES.sha256) for the input assembly fingerprints.
 
 ## Credits
 HeLveTiCxHeRoS, with AI assistance. Original generated portrait. Native
@@ -52,7 +74,7 @@ game assets are referenced by their existing IDs, not redistributed.
 MIT licensed. See LICENSE and NOTICE.md for attribution and terms.
 
 ## Download
-[Download the installable release ZIP](release/Quartermaster-0.3.3-Forge.zip) (release candidate). Verify the optional [SHA-256 checksum](release/SHA256SUMS.txt).
+[Download the installable release ZIP](release/Quartermaster-0.3.4-Forge.zip) (release candidate). Verify the optional [SHA-256 checksum](release/SHA256SUMS.txt).
 
 
 ## Forge submission notes
@@ -66,5 +88,3 @@ MIT licensed. See LICENSE and NOTICE.md for attribution and terms.
 - The trader, quest and item IDs are unchanged; existing legitimate quest
   completion and progress are preserved.
 - VirusTotal of the exact ZIP and fresh-install in-game tests are required.
-
-

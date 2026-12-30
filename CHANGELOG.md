@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4
+- Reformatted the complete C# source, project files and compact JSON for human review.
+- Added source comments and an explicit, pinned, offline build/package script.
+- No gameplay or profile migration changes. Existing trader, quest and item IDs stay unchanged.
+
 ## 0.3.3
 - Matching client/server Forge GUID, plugin display name, exact tested compatibility and quieter status logging. Quest data unchanged.
 
