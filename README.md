@@ -1,6 +1,6 @@
 # Quartermaster
 
-**Version 0.3.3 — English release candidate for local SPT 5.0.1.**
+**Version 0.3.4 — English release candidate for local SPT 5.0.1.**
 
 Quartermaster is a custom fictional trader for a local single-player game.
 He sells eligible in-game catalogue items, including compatible mod-added
